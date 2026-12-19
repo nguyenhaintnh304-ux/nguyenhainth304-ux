@@ -1,94 +1,47 @@
-# NGUYỄN QUỐC HẢI - DATA ANALYST PORTFOLIO
+# Nguyễn Quốc Hải · Data Analyst
 
-Xin chào! Tôi là Nguyễn Quốc Hải, là một Data Analyst với đam mê khai thác các tập dữ liệu thực tế và chuyển hóa chúng thành các khuyến nghị chiến lược giúp doanh nghiệp tối ưu hóa doanh thu, cải thiện vận hành và nâng cao trải nghiệm khách hàng.
+Tôi phân tích dữ liệu bán hàng và tài chính bằng SQL Server, Python, Power BI và Excel. Tôi tốt nghiệp ngành Tài chính định lượng tại UFM và từng phân tích doanh thu, chi phí vận hành và dòng tiền tại Phúc Anh.
 
-Dưới đây là Portfolio tổng hợp các dự án phân tích dữ liệu nổi bật của tôi, được xây dựng theo tiêu chuẩn doanh nghiệp từ khâu xử lý dữ liệu kỹ thuật đến trực quan hóa và báo cáo cấp quản lý.
+## Dự án nổi bật
 
----
+### PIMS · Theo dõi danh mục cổ phiếu và ETF
 
-## Công cụ & Kỹ năng
+**Google Sheets · Apps Script · HTML**
 
-**Ngôn ngữ:** Python (Pandas, NumPy), SQL Server.
+PIMS đọc giao dịch và giá đóng cửa từ Google Sheets, tính giá vốn, lãi/lỗ đã thực hiện, lãi/lỗ chưa thực hiện và cổ tức tiền mặt. Dashboard HTML hiển thị số liệu theo mã và toàn danh mục. Báo cáo Gmail theo lịch đưa người dùng về dashboard và hiển thị cảnh báo khi chạm ngưỡng cấu hình.
 
-**Trực quan hóa dữ liệu:** Power BI (DAX, Power Query), Excel.
+**Tình huống kiểm thử.** Khi sang tháng mới mà chưa có giá đóng cửa, dashboard tiếp tục hiển thị dữ liệu tháng trước. Khi có giá phiên đầu tiên, dashboard chuyển sang tháng mới. Bộ kiểm thử dùng giao dịch giả lập và bao gồm cả trường hợp chuyển năm.
 
-**Kỹ năng phân tích:** phân tích hành vi khách hàng, phân tích thị trường, mô hình hóa dữ liệu, kỹ thuật đặc trưng.
+### VN Stock Agents · Đọc dữ liệu cổ phiếu Việt Nam
 
-**Truyền thông kinh doanh:** Soạn thảo báo cáo, thiết kế Slide thuyết trình cấp quản lý.
+**Python · Streamlit · SQLite · CrewAI · Ollama**
 
----
+Ứng dụng hiển thị giá, báo cáo tài chính, dòng tiền và tin tức. Python chuẩn hóa dữ liệu thị trường và tính chỉ số, giá vốn và lãi/lỗ. Agent giải thích số liệu và gợi ý ghép tên cột khi nhập CSV hoặc Excel. Người dùng xác nhận cột, ngày và đơn vị giá trước khi lưu giao dịch vào SQLite.
 
-## Các Dự Án Tiêu Biểu
+**Tình huống kiểm thử.** Sau khi nhập 9 giao dịch giả lập, ứng dụng hiển thị 100 cổ phiếu còn lại cho mỗi mã FPT, MBB và HPG, với giá vốn còn lại là 8.703.000 đồng và lỗ đã thực hiện 437.500 đồng. Dự án tham khảo mẫu Financial Analyst DeepSeek của patchy631 và bổ sung luồng dữ liệu Việt Nam cùng bước xác nhận khi nhập giao dịch.
 
-### Dự án 1: E-Commerce Online Sales Analysis
-**Giải pháp tối ưu doanh thu và cá nhân hóa chính sách giá dựa trên 1.000 giao dịch thương mại điện tử.**
+### E-Commerce Online Sales Analysis
 
-<p align="center">
-  <!-- HƯỚNG DẪN: Thay thế đường dẫn ảnh dưới đây bằng ảnh dashboard Power BI của bạn -->
-  <img src="https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis/blob/main/images/dashboard.png?raw=true" width="85%" alt="E-Commerce Sales Analytics Dashboard">
-</p>
+**SQL Server · Power BI**
 
-**Bối cảnh:** Một doanh nghiệp thương mại điện tử cần theo dõi doanh số, đánh giá hiệu quả sản phẩm và tìm kiếm các cơ hội tăng trưởng doanh thu theo chu kỳ thời gian và phân bổ thị trường.
+Phân tích 1.000 đơn hàng để theo dõi doanh thu, cơ cấu danh mục và giá trị đơn hàng trung bình theo thành phố. Điện tử đóng góp 78,2% doanh thu trong tập dữ liệu. Dashboard cho phép đối chiếu doanh thu với sản lượng theo sản phẩm và lọc theo tháng.
 
-**Mục tiêu:** Phân tích dữ liệu giao dịch để tìm ra các điểm nghẽn doanh thu, sự khác biệt giữa sản lượng bán ra và giá trị mang lại, đồng thời đo lường mức độ chịu chi (AOV) của từng thành phố.
+[Kho dự án và truy vấn SQL](https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis) · [Ảnh dashboard](https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis/blob/main/images/dashboard.png)
 
-**Quy trình:**
+## Dự án khác
 
-*   Import dữ liệu trên SQL Server.
-*   Thực hiện các truy vấn phân tích chuyên sâu trên SQL Server.
-*   Thiết kế dasboard trên Power BI với tông màu hồng cánh sen hiện đại, tích hợp các thẻ KPI chính (1,000 khách hàng, $27.62M doanh thu) và bộ lọc theo tháng.
-    
-**Kết quả & Khuyến nghị Kinh doanh:**
+### Shopping Trends and Customer Behaviour
 
-*   **Tập trung vào danh mục cốt lõi:** Ngành hàng Điện tử (Electronics) đóng góp tới **78.2% tổng doanh thu** ($21.61M), trong đó Laptop ($11.41M) và Tablet ($5.93M) là hai mũi nhọn tài chính. Khuyến nghị tối ưu hóa tồn kho và chính sách bảo hành riêng cho dòng sản phẩm này.
-*   **Chiến lược bán kèm thông minh (Cross-sell):** T-Shirt dẫn đầu tuyệt đối về sản lượng bán ra (259 đơn) nhưng đóng góp doanh thu thấp. Doanh nghiệp nên đóng gói combo T-Shirt + phụ kiện cao cấp để kích cầu mua sắm.
-*   **Tối ưu lịch marketing:** Doanh thu đạt đỉnh vào thứ hai và thứ ba (chiếm hơn 34% tổng doanh thu). Khuyến nghị đẩy mạnh các chương trình Flash Sale, quảng cáo và gửi email marketing vào các thời gian này.
-*   **Phân hóa chính sách giá (AOV) theo thành phố:** Khách hàng ở Bangalore và Kolkata cực kỳ chịu chi với giá trị đơn hàng trung bình (AOV) vượt trội (>34,000 USD/đơn), trong khi Hyderabad có AOV thấp nhất (<20,000 USD/đơn). Khuyến nghị chạy gói sản phẩm cao cấp tại Bangalore, Kolkata và chạy chương trình trợ giá, combo tiết kiệm tại Hyderabad, Ahmedabad để kích cầu.
+**Python · SQL Server · Power BI**
 
-**Liên kết dự án:**
-*   [Chi tiết dự án](https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis)
-*   [Dashboard](https://app.powerbi.com/links/2uwaSalKxi?ctid=948ae523-08bd-414e-a287-22da3e46c1eb&pbi_source=linkShare)
-*   [Slide thuyết trình](https://docs.google.com/presentation/d/1Z34q1Pl6uk8ppeZQdUR1pjuQ5l4iia0b8kC_W9Jw4FI/edit?slide=id.p1#slide=id.p1)
+Chuẩn hóa dữ liệu mua sắm bằng pandas, phân nhóm khách hàng và xây dựng dashboard Power BI. Trong 3.476 khách đã mua hơn 5 lần, 2.518 khách (72,4%) chưa đăng ký thành viên. Đây là nhóm có thể ưu tiên khi thử nghiệm ưu đãi đăng ký.
 
----
+[Kho dự án và quy trình phân tích](https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour) · [Ảnh dashboard](https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour/blob/main/Images/dashboard.png)
 
-### Dự án 2: Shopping Trends And Customer Behaviour
-**Xây dựng quy trình ETL làm sạch dữ liệu tự động bằng Python và tối ưu hóa chính sách thành viên của khách hàng.**
+### Ổn định tài chính của các ngân hàng thương mại Việt Nam
 
-<p align="center">
-  <!-- HƯỚNG DẪN: Thay thế đường dẫn ảnh dưới đây bằng ảnh dashboard Power BI của bạn -->
-  <img src="https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour/blob/main/Images/dashboard.png" width="85%" alt="Customer Behavior Analytics Dashboard">
-</p>
+Nghiên cứu dữ liệu bảng của 18 ngân hàng niêm yết giai đoạn 2015–2024. So sánh các mô hình hồi quy dữ liệu bảng và dùng FGLS để ước lượng mối liên hệ giữa các chỉ số tài chính và Z-score.
 
-**Bối cảnh:** Ban giám đốc một chuỗi bán lẻ muốn hiểu rõ các yếu tố (độ tuổi, giảm giá, hình thức vận chuyển) tác động đến hành vi mua sắm lặp lại và quyết định đăng ký thành viên của khách hàng.
+## Liên hệ
 
-**Mục tiêu:** Làm sạch và chuẩn hóa dữ liệu thô bị khuyết thiếu, phân đoạn khách hàng theo mức độ trung thành và đề xuất giải pháp thúc đẩy chương trình thẻ thành viên.
-
-**Quy trình:**
-
-*   Sử dụng Python (Pandas) trong Jupyter Notebook để khám phá dữ liệu.
-*   Chuẩn hóa tên cột sang định dạng `snake_case`, thực hiện kỹ thuật đặc trưng phân nhóm tuổi (`age_group` qua hàm `pd.qcut`) và số hóa cột tần suất mua hàng sang số ngày cụ thể.
-*   Import dữ liệu sạch từ Python vào SQL Server.
-*   Thực hiện các truy vấn phân tích chuyên sâu trên SQL Server.
-*   Xây dựng báo cáo Power BI Dashboard trực quan hóa tỷ lệ khách hàng đăng ký thành viên, doanh thu phân bổ theo nhóm tuổi và tích hợp hệ thống bộ lọc Button Slicers.
-
-**Kết quả & Khuyến nghị Kinh doanh:**
-
-*   **Thúc đẩy Giao hàng nhanh (Express Shipping):** Mức chi tiêu trung bình của khách hàng lựa chọn hình thức Express Shipping cao hơn đáng kể so với Standard. Doanh nghiệp nên tối ưu hóa quy trình đóng gói và hợp tác sâu với các đơn vị vận chuyển hỏa tốc để thúc đẩy doanh số.
-*   **Cơ hội vàng chuyển đổi Thành viên:** Có tới 2.500 khách hàng mua sắm trên 5 lần nhưng chưa đăng ký thành viên (chỉ có 958 người đã đăng ký). Điều này chứng tỏ gói đặc quyền thành viên hiện tại chưa đủ sức hấp dẫn. Đề xuất: Thiết lập chương trình tặng điểm thưởng gấp đôi và miễn phí vận chuyển cho đơn hàng thứ 6 trở đi nếu đăng ký thẻ thành viên.
-*   **Hướng tới đúng phân khúc tuổi chủ chốt:** Nhóm người trẻ (young adults) đóng góp doanh thu cao nhất hệ thống. Doanh nghiệp nên dịch chuyển ngân sách tiếp thị sang các kênh xã hội trẻ trung để tiếp cận tối đa tệp khách hàng tiềm năng này.
-
-**Liên kết dự án:**
-*   [Chi tiết dự án](https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour)
-*   [Dashboard](https://app.powerbi.com/links/Xy9Hy-o01f?ctid=948ae523-08bd-414e-a287-22da3e46c1eb&pbi_source=linkShare)
-*   [Slide thuyết trình](https://docs.google.com/presentation/d/1Z34q1Pl6uk8ppeZQdUR1pjuQ5l4iia0b8kC_W9Jw4FI/edit?usp=sharing)
-
----
-
-## Liên hệ 
-
-*   **Email:** [nguyenhaintnh304@gmail.com](mailto:[nguyenhaintnh304@gmail.com)
-*   **Số điện thoại:** [0967528361]
-
----
-*Cảm ơn bạn đã dành thời gian ghé thăm Portfolio của tôi! Chúc bạn một ngày tuyệt vời.*
+[nguyenhainth304@gmail.com](mailto:nguyenhainth304@gmail.com)
