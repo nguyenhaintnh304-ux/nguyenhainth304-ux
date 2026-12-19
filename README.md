@@ -10,6 +10,12 @@ Tôi phân tích dữ liệu bán hàng và tài chính bằng SQL Server, Pytho
 
 PIMS đọc giao dịch và giá đóng cửa từ Google Sheets, tính giá vốn, lãi/lỗ đã thực hiện, lãi/lỗ chưa thực hiện và cổ tức tiền mặt. Dashboard HTML hiển thị số liệu theo mã và toàn danh mục. Báo cáo Gmail theo lịch đưa người dùng về dashboard và hiển thị cảnh báo khi chạm ngưỡng cấu hình.
 
+[Xem ảnh dashboard](assets/pims-dashboard-demo.jpg) · [Xem email cảnh báo mẫu](assets/pims-email-demo.jpg)
+
+<a href="assets/pims-dashboard-demo.jpg"><img src="assets/pims-dashboard-demo.jpg" width="760" alt="PIMS hiển thị lãi lỗ theo ngày và cảnh báo vượt ngưỡng với dữ liệu giả lập"></a>
+
+*Ảnh từ giao diện PIMS, dùng giá và giao dịch giả lập.*
+
 **Tình huống kiểm thử.** Khi sang tháng mới mà chưa có giá đóng cửa, dashboard tiếp tục hiển thị dữ liệu tháng trước. Khi có giá phiên đầu tiên, dashboard chuyển sang tháng mới. Bộ kiểm thử dùng giao dịch giả lập và bao gồm cả trường hợp chuyển năm.
 
 ### VN Stock Agents · Đọc dữ liệu cổ phiếu Việt Nam
@@ -26,7 +32,9 @@ PIMS đọc giao dịch và giá đóng cửa từ Google Sheets, tính giá v�
 
 Phân tích 1.000 đơn hàng để theo dõi doanh thu, cơ cấu danh mục và giá trị đơn hàng trung bình theo thành phố. Điện tử đóng góp 78,2% doanh thu trong tập dữ liệu. Dashboard cho phép đối chiếu doanh thu với sản lượng theo sản phẩm và lọc theo tháng.
 
-[Kho dự án và truy vấn SQL](https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis) · [Ảnh dashboard](https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis/blob/main/images/dashboard.png)
+[Xem ảnh dashboard](https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis/blob/main/images/dashboard.png) · [Xem dự án và truy vấn SQL](https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis)
+
+<a href="https://github.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis/blob/main/images/dashboard.png"><img src="https://raw.githubusercontent.com/nguyenhaintnh304-ux/E-Commerce-Online-Sales-Analysis/main/images/dashboard.png" width="760" alt="Dashboard Power BI về doanh thu, đơn hàng và sản lượng bán hàng thương mại điện tử"></a>
 
 ## Dự án khác
 
@@ -36,7 +44,9 @@ Phân tích 1.000 đơn hàng để theo dõi doanh thu, cơ cấu danh mục v�
 
 Chuẩn hóa dữ liệu mua sắm bằng pandas, phân nhóm khách hàng và xây dựng dashboard Power BI. Trong 3.476 khách đã mua hơn 5 lần, 2.518 khách (72,4%) chưa đăng ký thành viên. Đây là nhóm có thể ưu tiên khi thử nghiệm ưu đãi đăng ký.
 
-[Kho dự án và quy trình phân tích](https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour) · [Ảnh dashboard](https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour/blob/main/Images/dashboard.png)
+[Xem ảnh dashboard](https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour/blob/main/Images/dashboard.png) · [Xem dự án và quy trình phân tích](https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour)
+
+<a href="https://github.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour/blob/main/Images/dashboard.png"><img src="https://raw.githubusercontent.com/nguyenhaintnh304-ux/Shopping-Trends-And-Customer-Behaviour/main/Images/dashboard.png" width="760" alt="Dashboard Power BI về chi tiêu, nhóm tuổi và trạng thái thành viên của khách mua sắm"></a>
 
 ### Ổn định tài chính của các ngân hàng thương mại Việt Nam
 
