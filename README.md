@@ -1,6 +1,6 @@
 # NGUYỄN QUỐC HẢI - DATA ANALYST PORTFOLIO
 
-Tôi tốt nghiệp ngành Tài chính định lượng tại UFM và từng phân tích doanh thu, chi phí vận hành và dòng tiền tại Phúc Anh. Các dự án dưới đây tập trung vào phân tích bán hàng, hành vi khách hàng và dữ liệu tài chính.
+Tôi là Nguyễn Quốc Hải, tốt nghiệp ngành Tài chính định lượng tại UFM. Trong portfolio này, tôi phân tích dữ liệu bán hàng và hành vi khách hàng, đồng thời xây dựng dashboard tự động theo dõi danh mục cổ phiếu và ETF.
 
 ## Công cụ & Kỹ năng
 
