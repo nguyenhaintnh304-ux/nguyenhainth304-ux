@@ -24,6 +24,10 @@ PIMS đọc giao dịch và giá đóng cửa từ Google Sheets, tính giá v�
 
 Ứng dụng hiển thị giá, báo cáo tài chính, dòng tiền và tin tức. Python chuẩn hóa dữ liệu thị trường và tính chỉ số, giá vốn và lãi/lỗ. Agent giải thích số liệu và gợi ý ghép tên cột khi nhập CSV hoặc Excel. Người dùng xác nhận cột, ngày và đơn vị giá trước khi lưu giao dịch vào SQLite.
 
+[Xem kết quả danh mục mẫu](assets/vn-stock-portfolio-demo.jpg) · [Xem bước kiểm tra CSV trước khi lưu](assets/vn-stock-import-demo.jpg)
+
+<a href="assets/vn-stock-portfolio-demo.jpg"><img src="assets/vn-stock-portfolio-demo.jpg" width="760" alt="VN Stock Agents hiển thị giá vốn, số cổ phiếu còn giữ và lãi lỗ đã chốt sau khi nhập giao dịch giả lập"></a>
+
 **Tình huống kiểm thử.** Sau khi nhập 9 giao dịch giả lập, ứng dụng hiển thị 100 cổ phiếu còn lại cho mỗi mã FPT, MBB và HPG, với giá vốn còn lại là 8.703.000 đồng và lỗ đã thực hiện 437.500 đồng. Dự án tham khảo mẫu Financial Analyst DeepSeek của patchy631 và bổ sung luồng dữ liệu Việt Nam cùng bước xác nhận khi nhập giao dịch.
 
 ### E-Commerce Online Sales Analysis
