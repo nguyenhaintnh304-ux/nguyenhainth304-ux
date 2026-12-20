@@ -78,7 +78,7 @@ Apps Script tính số liệu từ giao dịch và giá đóng cửa. Dashboard 
 Khi tháng mới chưa có giá đóng cửa, dashboard tiếp tục hiển thị tháng trước. Khi có giá phiên đầu tiên, dashboard chuyển sang tháng mới. Bộ kiểm thử dùng dữ liệu giả lập và bao gồm cả chuyển năm.
 
 **Liên kết dự án**  
-[Xem ảnh dashboard](assets/pims-dashboard-demo.jpg) · [Xem email cảnh báo mẫu](assets/pims-email-demo.jpg)
+[Xem kho dự án trên GitHub](https://github.com/nguyenhaintnh304-ux/portfolio-monitor) · [Xem ảnh dashboard](assets/pims-dashboard-demo.jpg) · [Xem email cảnh báo mẫu](assets/pims-email-demo.jpg)
 
 ---
 
@@ -101,7 +101,7 @@ Python chuẩn hóa dữ liệu và tính chỉ số, giá vốn và lãi/lỗ. 
 Sau khi nhập 9 giao dịch giả lập, còn 100 cổ phiếu cho mỗi mã FPT, MBB và HPG. Giá vốn còn lại là 8.703.000 đồng và lỗ đã thực hiện là 437.500 đồng. Dự án tham khảo Financial Analyst DeepSeek của patchy631 và bổ sung luồng dữ liệu Việt Nam cùng bước xác nhận giao dịch.
 
 **Liên kết dự án**  
-[Xem kết quả danh mục mẫu](assets/vn-stock-portfolio-demo.jpg) · [Xem bước kiểm tra CSV trước khi lưu](assets/vn-stock-import-demo.jpg)
+[Xem kho dự án trên GitHub](https://github.com/nguyenhaintnh304-ux/vn-stock-agents) · [Xem kết quả danh mục mẫu](assets/vn-stock-portfolio-demo.jpg) · [Xem bước kiểm tra CSV trước khi lưu](assets/vn-stock-import-demo.jpg)
 
 ## Dự án khác
 
